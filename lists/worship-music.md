@@ -1,0 +1,44 @@
+# 🎵 赞美诗歌
+
+查找诗歌、歌谱和伴奏。使用前请核对授权。
+
+[返回总目录](../README.md) · [在恩典导航浏览此分类](https://gracemap.link/categories/worship-music)
+
+- [赞！赞美诗歌](<https://www.zanmei.cc/>) · 中文 · 免费  
+  福音音乐 App，可收听原创诗歌，官网提供手机与电脑客户端下载。
+- [天韵合唱团](<https://www.heavenlymelody.com.tw/>) · 中文  
+  华语福音合唱团的官方作品与专辑目录。
+- [声合为一](<https://www.laijingbai.com/>) · 中文  
+  提供华语诗歌推荐、敬拜文章及部分双语资源。
+- [轻轻听](<https://glm.yulecedar.com/>) · 中文 · 免费  
+  可在网页上收听适合安静、祷告或灵修时播放的福音轻音乐。
+- [H-Music 赞美诗歌共享平台](<https://h-music.us/>) · 中文  
+  基督教诗歌共享平台，可查找敬拜歌曲、诗歌本和简谱。
+- [美歌网](<http://www.jdjgq.com/>) · 中文 · 免费  
+  华语赞美诗歌试听网站，可按专辑、歌手和诗歌分类浏览。
+- [基督教歌谱大全](<http://www.godgepu.cn/>) · 中文 · 免费  
+  华语赞美诗歌乐谱库，可查找简谱、五线谱、和弦谱与歌词。
+- [诗歌本](<https://shigeben.xyz/>) · 中文 · 免费  
+  以歌谱为主的中文圣诗工具，收录多地诗歌本，提供手机和电脑版本。
+- [救世传播协会（ORTV）](<https://www.ortv.com/>) · 中文、英文  
+  台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
+- [赞美之泉](<https://sop.org/>) · 中文、英文 · 部分免费  
+  华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。
+- [新心音乐](<https://home.newheartmusic.org/NewHeart/Page/56>) · 中文、英文 · 部分免费  
+  新心音乐事工的官方页面，汇集敬拜诗歌和专辑。
+- [爱赞美](<https://www.zanmei.ai/>) · 中文  
+  可按歌手、专辑和歌单查找华语基督教诗歌。
+- [学圣诗](<https://www.xueshengshi.com/>) · 中文 · 免费  
+  华语四声部圣诗练唱网站，提供分声部示范、伴奏、五线谱和简谱。
+- [Hymnary 诗歌档案](<https://hymnary.org/>) · 英文 · 部分免费  
+  可按歌词、曲调、作者和诗歌集查找圣诗。
+- [Getty Music 圣诗](<https://www.gettymusic.com/>) · 英文 · 部分免费  
+  Getty Music 的当代圣诗、专辑及会众歌唱资源。
+- [Sovereign Grace Music](<https://sovereigngracemusic.com/>) · 英文 · 部分免费  
+  可按专辑或歌曲查找基督教敬拜音乐与相关资料。
+- [PraiseCharts 敬拜乐谱](<https://www.praisecharts.com/>) · 英文 · 部分免费  
+  英文敬拜音乐平台，提供和弦谱、主旋律谱、乐团配器与多轨伴奏。
+- [Resound Worship](<https://www.resoundworship.org/>) · 英文 · 部分免费  
+  英国原创敬拜诗歌，提供免费主旋律谱与和弦谱，部分合唱谱和伴奏收费。
+- [WorshipCommons](<https://worshipcommons.org/>) · 英文 · 免费  
+  免费的英文敬拜曲库，提供歌词、可换调和弦谱及投影资料。
