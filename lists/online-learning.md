@@ -16,26 +16,18 @@
   提供圣经、神学和教会事工等免费在线课程的基督教学习平台。
 - [中国基督教历史资料库](<https://chcdatabase.com/zh/>) · 中文、英文  
   利用数据库与地图呈现中国基督教历史资料。
-- [华人基督教史人物传记](<https://www.bdcconline.net/zh-hant>) · 中文、英文 · 免费  
-  收录华人基督徒与在华事工人员的历史传记。
 - [约瑟粮仓](<https://josephstorehouses.net/>) · 中文  
   中文基督教阅读与音频资源网站，收录有声书、讲道、灵修和圣经注释。
 - [新造的宝贝](<https://www.belovednewcreation.com/>) · 中文  
   繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [生命之道](<https://logoszoes.org/>) · 中文  
   杨全荣牧师的华语释经讲道网站，按圣经经卷整理讲道、文字稿和读经计划。
-- [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
-  数码圣经协会编制的华语基督教电子资料汇编。
 - [汉语基督教研究网](<https://chinesecs.cn/>) · 中文  
   汇集汉语基督教研究资讯与文献的学术网站。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
   波士顿大学研究中心整理的中国基督教历史海报数字馆藏。
-- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
-  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [空中神学院](<https://www.kongshenwang.com/>) · 中文  
   环球广播开办的华语线上圣经与神学培训。
-- [弥赛亚改革宗神学翻译网](<https://https.ng/>) · 中文  
-  中文改革宗学习网站，提供神学资源导航、圣经辅导课程和在线读经。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [圣经问答 中文版](<https://www.gotquestions.org/Chinese/>) · 中文、英文 · 免费  
@@ -56,6 +48,8 @@
   结合中文学习与圣经启蒙，提供家庭版和课堂版教材。
 - [微读书城](<https://wdbook.com/app>) · 中文  
   面向中文读者的基督教电子书平台，可在官方页面选择下载方式。
+- [华人基督教史人物传记](<https://www.bdcconline.net/zh-hant>) · 中文、英文 · 免费  
+  收录华人基督徒与在华事工人员的历史传记。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，非基督教查经教材。提供中文界面，可查阅塔纳赫、妥拉及犹太传统注释。
 - [中国基督教书刊](<https://www.chinachristianbooks.org/>) · 中文 · 免费  
@@ -70,6 +64,12 @@
   恩道出版旗下的华文基督教电子书平台。
 - [士每拿培训资料中心](<https://www.smyrnasrci.org/courses/>) · 中文  
   面向华人教会的培训资料中心，提供影音和文字教材。
+- [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
+  数码圣经协会编制的华语基督教电子资料汇编。
+- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
+  面向华语基督徒的回族文化、跨文化关系和祷告资料。
+- [弥赛亚改革宗神学翻译网](<https://https.ng/>) · 中文  
+  中文改革宗学习网站，提供神学资源导航、圣经辅导课程和在线读经。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
