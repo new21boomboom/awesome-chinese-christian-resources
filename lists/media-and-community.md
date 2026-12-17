@@ -4,6 +4,8 @@
 
 [返回总目录](../README.md) · [在恩典导航浏览此分类](https://gracemap.link/categories/media-and-community)
 
+- [爱祷告 iPray](<https://ipray.love/?language=zh>) · 中文、英文 · 免费  
+  免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
 - [AiNews 爱报道](<https://www.loveainews.com/home>) · 中文、英文  
@@ -14,6 +16,10 @@
   台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
 - [爱诺园](<https://loveuno.com/>) · 中文  
   中华基督教网络发展协会提供的基督徒交友平台。
+- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
+  台湾华语基督教新闻网站，报道教会活动与信仰见证。
+- [真理报](<https://truthmonthly.com/>) · 中文  
+  在加拿大创办的华语福音报刊，提供信仰与生活文章。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [今日基督教](<https://zh.christianitytoday.com/>) · 中文 · 部分免费  
@@ -54,10 +60,6 @@
   香港基督教媒体，提供教会新闻、社会评论和专栏。
 - [金灯台活页刊](<https://chs.goldenlampstand.org/index.php>) · 中文  
   金灯台出版社的中文基督教刊物，刊载释经、灵修及教会事工文章。
-- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
-  台湾华语基督教新闻网站，报道教会活动与信仰见证。
-- [真理报](<https://truthmonthly.com/>) · 中文  
-  在加拿大创办的华语福音报刊，提供信仰与生活文章。
 - [改革宗经典出版社](<https://china-truth.com/>) · 中文  
   华语改革宗神学出版社，提供出版书目与相关资源。
 - [基督邮报](<https://www.christianpost.com/>) · 英文 · 免费  
