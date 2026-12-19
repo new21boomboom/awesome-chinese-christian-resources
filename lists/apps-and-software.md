@@ -8,18 +8,30 @@
   YouVersion 的网页版和圣经 App 提供中文等多语译本、读经计划及有声圣经。
 - [微读圣经](<https://wd.bible/>) · 中文、英文  
   微读圣经是华语读经 App，提供中文圣经译本、读经计划和音频。
-- [赞！赞美诗歌](<https://www.zanmei.cc/>) · 中文 · 免费  
-  福音音乐 App，可收听原创诗歌，官网提供手机与电脑客户端下载。
+- [赞！赞美诗歌](<https://www.zanmeishige.net/>) · 中文 · 免费  
+  福音音乐 App，可在线收听原创诗歌，并下载手机或电脑客户端。
 - [圣经项目](<https://bibleproject.com/zh-hans/>) · 中文、英文、多语言 · 免费  
   用动画、播客和课程介绍圣经各卷及核心主题。
 - [H.Land App](<https://h-land.live/blog/11641>) · 中文 · 免费  
   H.Land 社区的手机应用，提供圣经阅读、祷告、灵修、听道笔记和论坛交流。
+- [朋友聆听](<https://pylt.us/>) · 中文 · 免费  
+  汇集良友电台节目、中英文有声圣经、灵修和讲道的收听应用。
 - [极演投影](<https://perfectcast.me/>) · 中文  
   为教会聚会与敬拜设计的桌面投影软件，可组织投影内容并播放音视频。
 - [爱祷告 iPray](<https://ipray.love/?language=zh>) · 中文、英文 · 免费  
   免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
 - [诗歌本](<https://shigeben.xyz/>) · 中文 · 免费  
   以歌谱为主的中文圣诗工具，收录多地诗歌本，提供手机和电脑版本。
+- [Accordance 圣经软件](<https://www.accordancebible.com/>) · 英文 · 付费  
+  面向深入研经和原文研究的桌面及移动软件。
+- [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
+  经典的Windows圣经阅读、检索与注释工具。
+- [儿童圣经 App](<https://www.bible.com/kids>) · 英文、多语言 · 免费  
+  YouVersion 提供的儿童互动圣经故事应用。
+- [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
+  英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
   面向中文读者的圣经阅读应用，提供手机端下载入口。
 - [主内圣经](<https://play.google.com/store/apps/details?id=com.zhunei.biblevip>) · 中文  
@@ -28,8 +40,10 @@
   现代藏文圣经译本，提供卫藏语、安多语和康巴语朗读及手机应用。
 - [Logos 圣经软件](<https://sc.logos.com/>) · 中文、英文、多语言 · 部分免费  
   Logos 提供中文研经资源、圣经原文工具和注释，可在网页、电脑与手机上使用。
-- [朋友聆听](<https://pylt.us/>) · 中文 · 免费  
-  汇集良友电台节目、中英文有声圣经、灵修和讲道的收听应用。
+- [橄榄树圣经](<https://www.olivetree.com/>) · 英文、多语言 · 部分免费  
+  支持多平台阅读、笔记和购买研经资料的圣经应用。
+- [Bible.is 有声圣经](<https://www.bible.is/>) · 英文、多语言 · 免费  
+  Faith Comes By Hearing 提供的多语言圣经音频与视频。
 - [赞美之泉](<https://sop.org/>) · 中文、英文 · 部分免费  
   华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。
 - [爱赞美](<https://www.zanmei.ai/>) · 中文  
@@ -40,17 +54,3 @@
   中文福音视频平台，提供移动端、电脑和电视端客户端。
 - [BBN 圣经广播网](<https://bbn1.bbnradio.org/schinese/>) · 中文、英文、多语言 · 免费  
   免费收听中文基督教广播，提供圣经教导、灵修、诗歌和节目重播。
-- [橄榄树圣经](<https://www.olivetree.com/>) · 英文、多语言 · 部分免费  
-  支持多平台阅读、笔记和购买研经资料的圣经应用。
-- [儿童圣经 App](<https://www.bible.com/kids>) · 英文、多语言 · 免费  
-  YouVersion 提供的儿童互动圣经故事应用。
-- [Bible.is 有声圣经](<https://www.bible.is/>) · 英文、多语言 · 免费  
-  Faith Comes By Hearing 提供的多语言圣经音频与视频。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
-- [Accordance 圣经软件](<https://www.accordancebible.com/>) · 英文 · 付费  
-  面向深入研经和原文研究的桌面及移动软件。
-- [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
-  经典的Windows圣经阅读、检索与注释工具。
-- [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
-  英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
