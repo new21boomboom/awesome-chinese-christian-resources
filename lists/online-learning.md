@@ -28,6 +28,8 @@
   汇集汉语基督教研究资讯与文献的学术网站。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
   波士顿大学研究中心整理的中国基督教历史海报数字馆藏。
+- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
+  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [空中神学院](<https://www.kongshenwang.com/>) · 中文  
   环球广播开办的华语线上圣经与神学培训。
 - [福音证主协会](<https://www.ccl.org.hk/>) · 中文  
@@ -46,8 +48,6 @@
   按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，非基督教查经教材。提供中文界面，可查阅塔纳赫、妥拉及犹太传统注释。
-- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
-  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
