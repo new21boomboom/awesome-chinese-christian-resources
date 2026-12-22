@@ -6,6 +6,8 @@
 
 - [圣经项目](<https://bibleproject.com/zh-hans/>) · 中文、英文、多语言 · 免费  
   用动画、播客和课程介绍圣经各卷及核心主题。
+- [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
+  按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [第三千禧年神学教育](<https://thirdmill.org/>) · 中文、英文、多语言 · 免费  
   提供多语言、可免费学习的系统神学与圣经课程。
 - [华人青少年基督教教育网](<https://chinachristianedu.wpcomstaging.com/k12-christian-education-resources-chinese/>) · 中文  
@@ -24,34 +26,32 @@
   杨全荣牧师的华语释经讲道网站，按圣经经卷整理讲道、文字稿和读经计划。
 - [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
   数码圣经协会编制的华语基督教电子资料汇编。
-- [汉语基督教研究网](<https://chinesecs.cn/>) · 中文  
-  汇集汉语基督教研究资讯与文献的学术网站。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
   波士顿大学研究中心整理的中国基督教历史海报数字馆藏。
-- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
-  面向华语基督徒的回族文化、跨文化关系和祷告资料。
-- [空中神学院](<https://www.kongshenwang.com/>) · 中文  
-  环球广播开办的华语线上圣经与神学培训。
 - [福音证主协会](<https://www.ccl.org.hk/>) · 中文  
   香港福音机构，提供中文门训、小组查经和灵修资源。
 - [海天书楼](<https://www.rockhousepublishers.com/>) · 中文  
   香港华人基督教出版社，出版《圣经启导本》及中文研经、灵修和儿童读物。
-- [基督教探索](<https://www.christianityexplored.asia/resourcessing>) · 中文、英文  
-  从《马可福音》认识耶稣；亚洲区资源页提供查找中文课程材料的入口。
 - [儿童天地](<https://www.lovekid.hk/>) · 中文  
   香港万国儿童布道团的儿童资源网站，提供圣经故事、动画和诗歌。
 - [以斯拉培训网络](<https://www.equiptoserve.org/>) · 中文  
   以圣经背景、历史和考古为特色，提供华语网课、文章、视频和圣地考察资料。
+- [使者书房](<https://www.afcspace.org/>) · 中文  
+  提供华语电子书、有声书、圣经课程和查经资料。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
-- [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
-  按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
+- [道声](<https://www.daovoices.com/>) · 中文  
+  收录华语讲道录音、查经和研经文字资料。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
-  犹太教文献参考，非基督教查经教材。提供中文界面，可查阅塔纳赫、妥拉及犹太传统注释。
+  犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
+- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
+  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
   社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
+- [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  
+  免费英文圣经教学网站，按主题整理讲道、教学视频和文章。
 - [圣经问答 中文版](<https://www.gotquestions.org/Chinese/>) · 中文、英文 · 免费  
   以主题问答整理圣经经文、基督教信仰与生活问题。
 - [火花 SPARKS](<https://www.sparks.bible/#/index>) · 中文  
