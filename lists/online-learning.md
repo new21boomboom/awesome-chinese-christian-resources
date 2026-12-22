@@ -38,6 +38,12 @@
   以圣经背景、历史和考古为特色，提供华语网课、文章、视频和圣地考察资料。
 - [使者书房](<https://www.afcspace.org/>) · 中文  
   提供华语电子书、有声书、圣经课程和查经资料。
+- [扎根建基有声书](<https://zhagenvoice.com/>) · 中文  
+  按主题浏览中文基督教有声书和音频节目。
+- [华人启发课程](<https://asiapacific.alpha.org/preview/cafs-sc/>) · 中文  
+  面向华人慕道者的基督教入门视频与小组讨论课程。
+- [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
+  免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [道声](<https://www.daovoices.com/>) · 中文  
@@ -56,7 +62,7 @@
   以主题问答整理圣经经文、基督教信仰与生活问题。
 - [火花 SPARKS](<https://www.sparks.bible/#/index>) · 中文  
   中文圣经数字平台，提供多译本对照、原文查阅与研经资料。
-- [利戈尼尔事工](<https://zh.ligonier.org/>) · 中文、英文、多语言 · 部分免费  
+- [林格尼尔福音事工](<https://zh.ligonier.org/>) · 中文、英文、多语言 · 部分免费  
   提供改革宗背景的圣经与神学教学、文章和音视频。
 - [中华网络圣约学院](<https://ccnci.org/>) · 中文  
   提供中文神学、圣经与敬拜培训讲课资源。

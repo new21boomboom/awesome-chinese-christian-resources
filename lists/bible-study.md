@@ -11,31 +11,35 @@
 - [基督教圣经（god66.cn）](<http://www.god66.cn/>) · 中文、英文、多语言  
   在线阅读和搜索多种圣经译本。
 - [微读圣经](<https://wd.bible/>) · 中文、英文  
-  微读圣经是非常受欢迎的华语读经 App，提供中文圣经译本、灵修资源、读经计划和音频。
+  非常受欢迎的华语读经 App，提供中文圣经译本、灵修资源、读经计划和音频。
 - [圣光圣经地理](<https://biblegeography.holylight.org.tw/>) · 中文 · 免费  
   可查询圣经地名、圣地地图、照片和地理背景。
-- [维吾尔语圣经协会](<https://cn.umkj.org/>) · 中文、英文、多语言 · 免费  
-  维吾尔语圣经协会官网，介绍现代维吾尔语圣经翻译项目，提供新约和部分旧约经文。
+- [研经工具](<https://yanjinggongju.com/>) · 中文 · 免费  
+  免费的中文研经网站，汇集圣经译本、原文辞典、解经注释与工具书。
 - [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
   按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
+- [以斯拉百科圣经](<https://www.e2sbible.com/index_ch.html>) · 中文  
+  中文在线研经工具，提供译本对照和圣经人物、地点资料。
 - [圣经简报站](<https://www.sjppt.net/>) · 中文  
   以简报呈现经文与背景的中文查经资料站。
 - [only.bible 在线圣经](<https://only.bible/zh/>) · 中文、英文、多语言 · 免费  
   在线阅读和收听多个圣经译本，支持译本对照与经文搜索。
 - [杭州教会 · 在线圣经](<https://hzjh.hangzhouchurch.com/bible/index.html>) · 中文  
   按旧约和新约书卷阅读中文圣经。
-- [Bible.org 圣经资源](<https://bible.org/>) · 中文、英文  
-  圣经与研经资料网站，附中文圣经下载入口。
 - [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
   提供中文圣经研读、救恩专题、图解和教义资料。
+- [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
+  用时间轴、地图和图表查看圣经人物与事件的背景。
+- [Ezra 经文查询工具](<https://kenhung.github.io/Ezra/>) · 中文 · 免费  
+  按词义查找相关经文，也能为网页上的经文引用显示预览。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
-- [研经工具](<https://yanjinggongju.com/>) · 中文 · 免费  
-  免费的中文研经网站，汇集圣经译本、原文辞典、解经注释与工具书。
-- [以斯拉百科圣经](<https://www.e2sbible.com/index_ch.html>) · 中文  
-  中文在线研经工具，提供译本对照和圣经人物、地点资料。
+- [维吾尔语圣经协会](<https://cn.umkj.org/>) · 中文、英文、多语言 · 免费  
+  维吾尔语圣经协会官网，介绍现代维吾尔语圣经翻译项目，提供新约和部分旧约经文。
 - [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
   免费在线读经，支持经文搜索和切换译本。
+- [Bible.org 圣经资源](<https://bible.org/>) · 中文、英文  
+  圣经与研经资料网站，附中文圣经下载入口。
 - [圣经门户](<https://www.biblegateway.com/>) · 英文、多语言 · 部分免费  
   提供多译本经文搜索、平行阅读、音频与读经计划。
 - [Bible Hub 圣经查考](<https://biblehub.com/>) · 英文 · 免费  
@@ -66,8 +70,6 @@
   查阅《圣经新译本》等中文圣经译本，以及研经出版和试读资讯。
 - [台湾圣经公会](<https://www.bstwn.org/>) · 中文  
   了解华语、台语、客语及原住民族语言圣经的翻译与出版。
-- [新眼光读经](<https://www.pct.org.tw/neweyes.aspx>) · 中文  
-  台湾基督长老教会的读经资源，提供每日和每周灵修及手机 App。
 - [BiblePics 圣经图画](<https://www.biblepics.co/zh>) · 中文、英文、多语言  
   配合 AI 插画阅读圣经，探索圣经人物、地点和家谱。
 - [Bible.is 有声圣经](<https://www.bible.is/>) · 英文、多语言 · 免费  
