@@ -12,6 +12,8 @@
   福音音乐 App，可在线收听原创诗歌，并下载手机或电脑客户端。
 - [圣经项目](<https://bibleproject.com/zh-hans/>) · 中文、英文、多语言 · 免费  
   用动画、播客和课程介绍圣经各卷及核心主题。
+- [圣经门户](<https://www.biblegateway.com/>) · 中文、英文、多语言 · 部分免费  
+  提供多译本经文搜索、平行阅读、音频与读经计划。
 - [H.Land App](<https://h-land.live/blog/11641>) · 中文 · 免费  
   H.Land 社区的手机应用，提供圣经阅读、祷告、灵修、听道笔记和论坛交流。
 - [朋友聆听](<https://pylt.us/>) · 中文 · 免费  
@@ -26,14 +28,14 @@
   面向深入研经和原文研究的桌面及移动软件。
 - [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
   经典的Windows圣经阅读、检索与注释工具。
-- [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
-  英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
 - [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
   结合英文圣经、原文编号、词典、注释与讲解资料。
+- [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
+  英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
   面向中文读者的圣经阅读应用，提供手机端下载入口。
-- [主内圣经](<https://play.google.com/store/apps/details?id=com.zhunei.biblevip>) · 中文  
-  中文圣经阅读与查考应用，可在 Google Play 查看。
+- [主内圣经](<https://biblepro.vip/>) · 中文  
+  圣经阅读与查考应用，自由、简洁、功能更全面的灵修工具。
 - [藏文圣经新译本](<https://zho.new-tibetan-bible.com/>) · 中文、英文、多语言 · 部分免费  
   现代藏文圣经译本，提供卫藏语、安多语和康巴语朗读及手机应用。
 - [BiblePics 圣经图画](<https://www.biblepics.co/zh>) · 中文、英文、多语言  
@@ -44,7 +46,7 @@
   支持多平台阅读、笔记和购买研经资料的圣经应用。
 - [儿童圣经 App](<https://www.bible.com/kids>) · 英文、多语言 · 免费  
   YouVersion 提供的儿童互动圣经故事应用。
-- [Bible.is 有声圣经](<https://www.bible.is/>) · 英文、多语言 · 免费  
+- [Bible.is 有声圣经](<https://www.bible.is/>) · 中文、英文、多语言 · 免费  
   Faith Comes By Hearing 提供的多语言圣经音频与视频。
 - [赞美之泉](<https://sop.org/>) · 中文、英文 · 部分免费  
   华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。

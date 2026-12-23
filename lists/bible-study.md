@@ -12,10 +12,12 @@
   在线阅读和搜索多种圣经译本。
 - [微读圣经](<https://wd.bible/>) · 中文、英文  
   非常受欢迎的华语读经 App，提供中文圣经译本、灵修资源、读经计划和音频。
+- [圣经门户](<https://www.biblegateway.com/>) · 中文、英文、多语言 · 部分免费  
+  提供多译本经文搜索、平行阅读、音频与读经计划。
 - [圣光圣经地理](<https://biblegeography.holylight.org.tw/>) · 中文 · 免费  
   可查询圣经地名、圣地地图、照片和地理背景。
-- [研经工具](<https://yanjinggongju.com/>) · 中文 · 免费  
-  免费的中文研经网站，汇集圣经译本、原文辞典、解经注释与工具书。
+- [维吾尔语圣经协会](<https://cn.umkj.org/>) · 中文、英文、多语言 · 免费  
+  维吾尔语圣经协会官网，介绍现代维吾尔语圣经翻译项目，提供新约和部分旧约经文。
 - [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
   按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [以斯拉百科圣经](<https://www.e2sbible.com/index_ch.html>) · 中文  
@@ -26,24 +28,22 @@
   在线阅读和收听多个圣经译本，支持译本对照与经文搜索。
 - [杭州教会 · 在线圣经](<https://hzjh.hangzhouchurch.com/bible/index.html>) · 中文  
   按旧约和新约书卷阅读中文圣经。
-- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
-  提供中文圣经研读、救恩专题、图解和教义资料。
-- [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
-  用时间轴、地图和图表查看圣经人物与事件的背景。
-- [Ezra 经文查询工具](<https://kenhung.github.io/Ezra/>) · 中文 · 免费  
-  按词义查找相关经文，也能为网页上的经文引用显示预览。
-- [H.Land](<https://h-land.live/>) · 中文  
-  华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
-- [维吾尔语圣经协会](<https://cn.umkj.org/>) · 中文、英文、多语言 · 免费  
-  维吾尔语圣经协会官网，介绍现代维吾尔语圣经翻译项目，提供新约和部分旧约经文。
 - [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
   免费在线读经，支持经文搜索和切换译本。
 - [Bible.org 圣经资源](<https://bible.org/>) · 中文、英文  
   圣经与研经资料网站，附中文圣经下载入口。
-- [圣经门户](<https://www.biblegateway.com/>) · 英文、多语言 · 部分免费  
-  提供多译本经文搜索、平行阅读、音频与读经计划。
+- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
+  提供中文圣经研读、救恩专题、图解和教义资料。
+- [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
+  用时间轴、地图和图表查看圣经人物与事件的背景。
+- [H.Land](<https://h-land.live/>) · 中文  
+  华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
+- [Ezra 经文查询工具](<https://kenhung.github.io/Ezra/>) · 中文 · 免费  
+  按词义查找相关经文，也能为网页上的经文引用显示预览。
 - [Bible Hub 圣经查考](<https://biblehub.com/>) · 英文 · 免费  
   提供英文译本平行阅读、注释与希伯来文和希腊文工具。
+- [国际标准圣经百科全书 ISBE](<https://www.internationalstandardbible.com/>) · 英文 · 免费  
+  可按字母索引或搜索查阅的免费英文圣经百科。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
   社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
@@ -54,10 +54,12 @@
   按新旧约书卷编排的中文圣经解读。
 - [华人基督徒查经资料网站](<https://www.ccbiblestudy.org/index-S.htm>) · 中文、英文 · 免费  
   可按经卷查阅中文注解、纲目与查经参考资料。
+- [研经工具](<https://yanjinggongju.com/>) · 中文 · 免费  
+  免费的中文研经网站，汇集圣经译本、原文辞典、解经注释与工具书。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
   面向中文读者的圣经阅读应用，提供手机端下载入口。
-- [主内圣经](<https://play.google.com/store/apps/details?id=com.zhunei.biblevip>) · 中文  
-  中文圣经阅读与查考应用，可在 Google Play 查看。
+- [主内圣经](<https://biblepro.vip/>) · 中文  
+  圣经阅读与查考应用，自由、简洁、功能更全面的灵修工具。
 - [环球圣经公会](<https://www.wwbible.org/>) · 中文、英文 · 部分免费  
   香港的中文圣经翻译与出版机构，提供多种在线译本、读经计划和研经资料。
 - [藏文圣经新译本](<https://zho.new-tibetan-bible.com/>) · 中文、英文、多语言 · 部分免费  
@@ -72,7 +74,9 @@
   了解华语、台语、客语及原住民族语言圣经的翻译与出版。
 - [BiblePics 圣经图画](<https://www.biblepics.co/zh>) · 中文、英文、多语言  
   配合 AI 插画阅读圣经，探索圣经人物、地点和家谱。
-- [Bible.is 有声圣经](<https://www.bible.is/>) · 英文、多语言 · 免费  
+- [以马忤斯之路 · 圣经神学译介](<https://yimawusi.net/>) · 中文 · 免费  
+  以圣经神学、释经讲章和研经日课为主的繁体中文网站。
+- [Bible.is 有声圣经](<https://www.bible.is/>) · 中文、英文、多语言 · 免费  
   Faith Comes By Hearing 提供的多语言圣经音频与视频。
 - [用中文教导圣经](<https://tbic.cc/>) · 中文  
   结合中文学习与圣经启蒙，提供家庭版和课堂版教材。

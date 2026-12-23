@@ -18,8 +18,6 @@
   利用数据库与地图呈现中国基督教历史资料。
 - [华人基督教史人物传记](<https://www.bdcconline.net/zh-hant>) · 中文、英文 · 免费  
   收录华人基督徒与在华事工人员的历史传记。
-- [约瑟粮仓](<https://josephstorehouses.net/>) · 中文  
-  中文基督教阅读与音频资源网站，收录有声书、讲道、灵修和圣经注释。
 - [新造的宝贝](<https://www.belovednewcreation.com/>) · 中文  
   繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [生命之道](<https://logoszoes.org/>) · 中文  
@@ -28,6 +26,8 @@
   数码圣经协会编制的华语基督教电子资料汇编。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
   波士顿大学研究中心整理的中国基督教历史海报数字馆藏。
+- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
+  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [福音证主协会](<https://www.ccl.org.hk/>) · 中文  
   香港福音机构，提供中文门训、小组查经和灵修资源。
 - [海天书楼](<https://www.rockhousepublishers.com/>) · 中文  
@@ -44,14 +44,16 @@
   面向华人慕道者的基督教入门视频与小组讨论课程。
 - [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
   免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
+- [环球华人宣教学期刊](<https://ojs.globalmissiology.org/index.php/chinese_s>) · 中文、英文 · 免费  
+  免费阅读华人宣教学期刊、跨文化宣教文章与历期档案。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [道声](<https://www.daovoices.com/>) · 中文  
   收录华语讲道录音、查经和研经文字资料。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
-- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
-  面向华语基督徒的回族文化、跨文化关系和祷告资料。
+- [约瑟粮仓](<https://josephstorehouses.net/>) · 中文  
+  中文基督教阅读与音频资源网站，收录有声书、讲道、灵修和圣经注释。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
@@ -90,3 +92,5 @@
   面向华人教会的培训资料中心，提供影音和文字教材。
 - [弥赛亚改革宗神学翻译网](<https://https.ng/>) · 中文  
   中文改革宗学习网站，提供神学资源导航、圣经辅导课程和在线读经。
+- [古旧福音](<https://old-gospel.net/>) · 中文 · 免费  
+  收录清教徒著作、改革宗神学文章、讲道和圣经注释译文。
