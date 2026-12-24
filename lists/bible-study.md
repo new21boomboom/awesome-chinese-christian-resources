@@ -28,26 +28,28 @@
   在线阅读和收听多个圣经译本，支持译本对照与经文搜索。
 - [杭州教会 · 在线圣经](<https://hzjh.hangzhouchurch.com/bible/index.html>) · 中文  
   按旧约和新约书卷阅读中文圣经。
-- [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
-  免费在线读经，支持经文搜索和切换译本。
 - [Bible.org 圣经资源](<https://bible.org/>) · 中文、英文  
   圣经与研经资料网站，附中文圣经下载入口。
 - [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
   提供中文圣经研读、救恩专题、图解和教义资料。
-- [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
-  用时间轴、地图和图表查看圣经人物与事件的背景。
-- [H.Land](<https://h-land.live/>) · 中文  
-  华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
 - [Ezra 经文查询工具](<https://kenhung.github.io/Ezra/>) · 中文 · 免费  
   按词义查找相关经文，也能为网页上的经文引用显示预览。
+- [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
+  免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
+- [H.Land](<https://h-land.live/>) · 中文  
+  华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
+- [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
+  免费在线读经，支持经文搜索和切换译本。
+- [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
+  用时间轴、地图和图表查看圣经人物与事件的背景。
 - [Bible Hub 圣经查考](<https://biblehub.com/>) · 英文 · 免费  
   提供英文译本平行阅读、注释与希伯来文和希腊文工具。
 - [国际标准圣经百科全书 ISBE](<https://www.internationalstandardbible.com/>) · 英文 · 免费  
   可按字母索引或搜索查阅的免费英文圣经百科。
-- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
-  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
   结合英文圣经、原文编号、词典、注释与讲解资料。
+- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
+  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [圣经问答 中文版](<https://www.gotquestions.org/Chinese/>) · 中文、英文 · 免费  
   以主题问答整理圣经经文、基督教信仰与生活问题。
 - [圣经综合解读](<https://cmcbiblereading.com/>) · 中文 · 免费  

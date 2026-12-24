@@ -40,8 +40,6 @@
   提摩太·凯勒及相关事工的讲道、播客与文章。
 - [Evangelical Focus](<https://evangelicalfocus.com/>) · 英文  
   面向欧洲的英文基督教新闻与评论，关注教会和社会议题。
-- [福音文摘](<https://new.gospel-news.org/>) · 中文 · 免费  
-  供在线阅读和收听的繁体中文福音、灵修与讲道资料。
 - [今日基督教](<https://zh.christianitytoday.com/>) · 中文、英文 · 部分免费  
   以简体中文报道全球教会、文化、信仰与公共议题。
 - [基督邮报](<https://chinese.christianpost.com/>) · 中文、英文 · 免费  
@@ -86,3 +84,5 @@
   华语改革宗神学出版社，提供出版书目与相关资源。
 - [恩雨之声](<https://sobem.org/>) · 中文  
   加拿大华语福音媒体事工，发布生命见证、人物访谈及国语、粤语节目。
+- [福音文摘](<https://new.gospel-news.org/>) · 中文 · 免费  
+  供在线阅读和收听的繁体中文福音、灵修与讲道资料。
