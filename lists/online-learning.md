@@ -46,6 +46,8 @@
   按主题浏览中文基督教有声书和音频节目。
 - [华人启发课程](<https://asiapacific.alpha.org/preview/cafs-sc/>) · 中文  
   面向华人慕道者的基督教入门视频与小组讨论课程。
+- [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
+  免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
 - [环球华人宣教学期刊](<https://ojs.globalmissiology.org/index.php/chinese_s>) · 中文、英文 · 免费  
   免费阅读华人宣教学期刊、跨文化宣教文章与历期档案。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
@@ -54,8 +56,6 @@
   收录华语讲道录音、查经和研经文字资料。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
-- [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
-  免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  

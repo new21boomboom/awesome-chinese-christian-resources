@@ -24,12 +24,12 @@
   免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
 - [诗歌本](<https://shigeben.xyz/>) · 中文 · 免费  
   以歌谱为主的中文圣诗工具，收录多地诗歌本，提供手机和电脑版本。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [Accordance 圣经软件](<https://www.accordancebible.com/>) · 英文 · 付费  
   面向深入研经和原文研究的桌面及移动软件。
 - [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
   经典的Windows圣经阅读、检索与注释工具。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
   英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
@@ -58,3 +58,5 @@
   中文福音视频平台，提供移动端、电脑和电视端客户端。
 - [BBN 圣经广播网](<https://bbn1.bbnradio.org/schinese/>) · 中文、英文、多语言 · 免费  
   免费收听中文基督教广播，提供圣经教导、灵修、诗歌和节目重播。
+- [宣教日引](<https://www.cross-roads.org/>) · 中文、英文 · 免费  
+  万民福音使团出版的宣教代祷与灵修季刊，提供每日阅读、音频与手机应用。
