@@ -14,6 +14,8 @@
   新加坡神学院校，提供华文与英文神学教育。中文官网可查阅学位课程及入学资讯。
 - [新加坡神学院](<https://www.sbc.edu.sg/zh/>) · 中文、英文  
   新加坡跨宗派神学院，设有华文与英文神学系。中文官网提供课程和报读资讯。
+- [香港神学院](<https://www.bshk.edu.hk/>) · 中文  
+  香港九龙塘的神学院，提供神学学位、公开旁听和延伸课程。
 - [伯特利神学院](<https://www.bethelhk.org/>) · 中文  
   香港跨宗派神学院，提供牧职培育、辅导牧养及属灵塑造课程。
 - [澳门圣经学院](<https://www.macaubible.org/>) · 中文、英文  
@@ -34,28 +36,24 @@
   多伦多华语神学教育，以普通话授课为主，部分课程使用粤语。
 - [澳洲华人教牧神学院](<https://ctca.edu.au/>) · 中文、英文  
   澳洲跨宗派华语神学院，提供教牧训练和普通话网络课程。
+- [新加坡浸信会神学院](<https://www.bts.edu.sg/zh-hans/>) · 中文、英文  
+  新加坡浸信会联会属下的神学院，提供华语与英语神学教育。
 - [马来西亚神学院](<https://stm.edu.my/cn/>) · 中文、英文  
   马来西亚跨宗派神学院，提供中文神学延伸课程与线上讲座。
 - [哥顿–康维尔神学院中文项目](<https://cacsemlink.org/>) · 中文  
   可浏览中文神学基础课程、学习安排及报名方式。
-- [香港神学院](<https://www.bshk.edu.hk/>) · 中文  
-  香港九龙塘的神学院，提供神学学位、公开旁听和延伸课程。
-- [新加坡浸信会神学院](<https://www.bts.edu.sg/zh-hans/>) · 中文、英文  
-  新加坡浸信会联会属下的神学院，提供华语与英语神学教育。
 - [普林斯顿神学院](<https://www.ptsem.edu/>) · 英文 · 部分免费  
   神学教育、研究项目、讲座与图书馆资源入口。
 - [牛津大学神学与宗教学院](<https://www.theology.ox.ac.uk/>) · 英文  
   牛津大学的神学与宗教研究院系。
 - [剑桥大学神学院](<https://www.divinity.cam.ac.uk/>) · 英文  
   剑桥大学的神学、宗教与宗教哲学课程和研究。
+- [杜伦大学神学与宗教系](<https://dur.ac.uk/departments/academic/theology-religion/>) · 英文  
+  英国杜伦大学的神学、圣经与宗教研究院系。
 - [哈佛大学神学院](<https://www.hds.harvard.edu/>) · 英文  
   哈佛大学的神学与跨宗教研究学院。
-- [耶鲁大学神学院](<https://divinity.yale.edu/>) · 英文  
-  耶鲁大学的神学研究与教牧教育学院。
 - [杜克大学神学院](<https://divinity.duke.edu/>) · 英文  
   源于联合卫理公会传统，提供神学和教牧教育。
-- [芝加哥大学神学院](<https://divinity.uchicago.edu/>) · 英文  
-  芝加哥大学的宗教研究与神学研究生院。
 - [海德堡大学神学院](<https://www.theologie.uni-heidelberg.de/en>) · 英文  
   海德堡大学神学院的英文官网。
 - [多伦多神学院联盟](<https://www.tst.edu/>) · 英文  
@@ -76,12 +74,16 @@
   跨宗派神学院，提供道学硕士、神学研究硕士及教牧学博士。
 - [纽约协和神学院](<https://utsnyc.edu/>) · 英文  
   纽约的跨宗派神学院，与哥伦比亚大学合作，提供道学硕士和跨宗教研习。
-- [杜伦大学神学与宗教系](<https://dur.ac.uk/departments/academic/theology-religion/>) · 英文  
-  英国杜伦大学的神学、圣经与宗教研究院系。
-- [鲁汶大学神学与宗教研究学院](<https://theo.kuleuven.be/en>) · 英文  
-  比利时鲁汶大学的神学与宗教研究学院。
+- [耶鲁大学神学院](<https://divinity.yale.edu/>) · 英文  
+  耶鲁大学的神学研究与教牧教育学院。
+- [芝加哥大学神学院](<https://divinity.uchicago.edu/>) · 英文  
+  芝加哥大学的宗教研究与神学研究生院。
+- [圣安德鲁斯大学神学院](<https://www.st-andrews.ac.uk/divinity/>) · 英文  
+  英国神学院，提供圣经研究及基督教神学课程。
 - [中国神学研究院](<https://www.cgst.edu/>) · 中文、英文 · 部分免费  
   香港华人神学教育机构的课程、研究与出版信息。
+- [鲁汶大学神学与宗教研究学院](<https://theo.kuleuven.be/en>) · 英文  
+  比利时鲁汶大学的神学与宗教研究学院。
 - [延世大学神学院](<https://yis.yonsei.ac.kr/theology/index.do>) · 英文、多语言  
   韩国延世大学的神学教育和研究机构。
 - [提摩太国际教育学院](<https://timotai.org/next/>) · 中文  
@@ -98,5 +100,3 @@
   达拉斯神学院中文课程、学位申请与免费线上学习入口。
 - [马来西亚浸信会神学院](<https://www.mbts.org.my/zh/online/elearning>) · 中文、英文  
   马来西亚浸信会神学院的中文神学远距课程入口。
-- [圣安德鲁斯大学神学院](<https://www.st-andrews.ac.uk/divinity/>) · 英文  
-  英国神学院，提供圣经研究及基督教神学课程。

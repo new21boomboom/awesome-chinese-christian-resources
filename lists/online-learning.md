@@ -6,6 +6,8 @@
 
 - [圣经项目](<https://bibleproject.com/zh-hans/>) · 中文、英文、多语言 · 免费  
   用动画、播客和课程介绍圣经各卷及核心主题。
+- [历史信仰](<https://thehistoricfaith.com/zh-hant>) · 中文、英文 · 免费  
+  免费早期教会课程、教父文库、有声圣经与查经工具。
 - [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
   按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
@@ -14,14 +16,14 @@
   提供多语言、可免费学习的系统神学与圣经课程。
 - [华人青少年基督教教育网](<https://chinachristianedu.wpcomstaging.com/k12-christian-education-resources-chinese/>) · 中文  
   为华人家庭、主日学与教师整理的 K–12 基督教教育资源。
+- [基督徒领导力研究院](<https://christianleaders.org/?redirect=0#>) · 中文、英文 · 免费  
+  提供圣经、神学和教会事工等免费在线课程的基督教学习平台。
 - [中国基督教历史资料库](<https://chcdatabase.com/zh/>) · 中文、英文  
   利用数据库与地图呈现中国基督教历史资料。
 - [华人基督教史人物传记](<https://www.bdcconline.net/zh-hant>) · 中文、英文 · 免费  
   收录华人基督徒与在华事工人员的历史传记。
 - [约瑟粮仓](<https://josephstorehouses.net/>) · 中文  
   中文基督教阅读与音频资源网站，收录有声书、讲道、灵修和圣经注释。
-- [新造的宝贝](<https://www.belovednewcreation.com/>) · 中文  
-  繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [生命之道](<https://logoszoes.org/>) · 中文  
   杨全荣牧师的华语释经讲道网站，按圣经经卷整理讲道、文字稿和读经计划。
 - [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
@@ -44,24 +46,24 @@
   按主题浏览中文基督教有声书和音频节目。
 - [华人启发课程](<https://asiapacific.alpha.org/preview/cafs-sc/>) · 中文  
   面向华人慕道者的基督教入门视频与小组讨论课程。
+- [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
+  免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
 - [环球华人宣教学期刊](<https://ojs.globalmissiology.org/index.php/chinese_s>) · 中文、英文 · 免费  
   免费阅读华人宣教学期刊、跨文化宣教文章与历期档案。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [道声](<https://www.daovoices.com/>) · 中文  
   收录华语讲道录音、查经和研经文字资料。
-- [基督徒领导力研究院](<https://christianleaders.org/?redirect=0#>) · 中文、英文 · 免费  
-  提供圣经、神学和教会事工等免费在线课程的基督教学习平台。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
-- [Shepherds Global Classroom（SGC）](<https://shepherdsglobal.org/zh-hans/>) · 中文、英文、多语言 · 免费  
-  免费圣经与门徒训练课程，可阅读简繁中文教材，并选听音频。
+- [新造的宝贝](<https://www.belovednewcreation.com/>) · 中文  
+  繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
-- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
-  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  
   免费英文圣经教学网站，按主题整理讲道、教学视频和文章。
+- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
+  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [圣经问答 中文版](<https://www.gotquestions.org/Chinese/>) · 中文、英文 · 免费  
   以主题问答整理圣经经文、基督教信仰与生活问题。
 - [火花 SPARKS](<https://www.sparks.bible/#/index>) · 中文  

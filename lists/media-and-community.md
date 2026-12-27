@@ -10,6 +10,8 @@
   提供华语电子书、有声书、圣经课程和查经资料。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
+- [AiNews 爱报道](<https://www.loveainews.com/home>) · 中文、英文  
+  面向亚裔美国读者的基督教媒体，发布时事评论、访谈与视频节目。
 - [境界](<https://jingjie.online/>) · 中文  
   华语基督教媒体，提供信仰见证、人物访谈、时评、音频与原创内容。
 - [救世传播协会（ORTV）](<https://www.ortv.com/>) · 中文、英文  
@@ -32,12 +34,6 @@
   收录华语讲道录音、查经和研经文字资料。
 - [华人基督徒圣地和平网络](<https://ccphl.net/>) · 中文 · 免费  
   从基督信仰角度报道和讨论圣地议题的繁体中文网站。
-- [AiNews 爱报道](<https://www.loveainews.com/home>) · 中文、英文  
-  面向亚裔美国读者的基督教媒体，发布时事评论、访谈与视频节目。
-- [基督时报](<https://www.chinachristiantimes.com/>) · 中文  
-  面向中文读者的基督教资讯与报道平台。
-- [时代论坛](<https://christiantimes.org.hk/Common/Reader/Version/Show.jsp?Pid=101&Version=0&Charset=gb2312>) · 中文  
-  香港基督教媒体，提供教会新闻、社会评论和专栏。
 - [灵命日粮 新加坡](<https://odb.sg/>) · 英文  
   灵命日粮事工的新加坡站，提供灵修文章和信仰资源。
 - [生命中的福音](<https://gospelinlife.com/>) · 英文  
@@ -78,6 +74,10 @@
   天泉宣教基金会旗下的华语基督教资源平台。
 - [福音影视网](<https://www.fuyin.tv/>) · 中文  
   华语基督教影音平台，收录讲道、见证、敬拜与课程。
+- [基督时报](<https://www.chinachristiantimes.com/>) · 中文  
+  面向中文读者的基督教资讯与报道平台。
+- [时代论坛](<https://christiantimes.org.hk/Common/Reader/Version/Show.jsp?Pid=101&Version=0&Charset=gb2312>) · 中文  
+  香港基督教媒体，提供教会新闻、社会评论和专栏。
 - [金灯台活页刊](<https://chs.goldenlampstand.org/index.php>) · 中文  
   金灯台出版社的中文基督教刊物，刊载释经、灵修及教会事工文章。
 - [改革宗经典出版社](<https://china-truth.com/>) · 中文  
