@@ -6,10 +6,8 @@
 
 - [圣经项目](<https://bibleproject.com/zh-hans/>) · 中文、英文、多语言 · 免费  
   用动画、播客和课程介绍圣经各卷及核心主题。
-- [历史信仰](<https://thehistoricfaith.com/zh-hant>) · 中文、英文 · 免费  
+- [历史信仰](<https://thehistoricfaith.com/zh>) · 中文、英文 · 免费  
   免费早期教会课程、教父文库、有声圣经与查经工具。
-- [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
-  按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
   免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
 - [第三千禧年神学教育](<https://thirdmill.org/>) · 中文、英文、多语言 · 免费  
@@ -30,8 +28,6 @@
   数码圣经协会编制的华语基督教电子资料汇编。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
   波士顿大学研究中心整理的中国基督教历史海报数字馆藏。
-- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
-  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [福音证主协会](<https://www.ccl.org.hk/>) · 中文  
   香港福音机构，提供中文门训、小组查经和灵修资源。
 - [海天书楼](<https://www.rockhousepublishers.com/>) · 中文  
@@ -54,22 +50,26 @@
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
 - [道声](<https://www.daovoices.com/>) · 中文  
   收录华语讲道录音、查经和研经文字资料。
+- [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
+  按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
 - [新造的宝贝](<https://www.belovednewcreation.com/>) · 中文  
   繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
+- [爱回民·我们一起来](<https://www.aihuimin.org/>) · 中文  
+  面向华语基督徒的回族文化、跨文化关系和祷告资料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
-- [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  
-  免费英文圣经教学网站，按主题整理讲道、教学视频和文章。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
   社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
+- [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  
+  免费英文圣经教学网站，按主题整理讲道、教学视频和文章。
 - [圣经问答 中文版](<https://www.gotquestions.org/Chinese/>) · 中文、英文 · 免费  
   以主题问答整理圣经经文、基督教信仰与生活问题。
 - [火花 SPARKS](<https://www.sparks.bible/#/index>) · 中文  
   中文圣经数字平台，提供多译本对照、原文查阅与研经资料。
 - [林格尼尔福音事工](<https://zh.ligonier.org/>) · 中文、英文、多语言 · 部分免费  
-  提供改革宗背景的圣经与神学教学、文章和音视频。
+  提供改革宗背景的圣经与神学教学、文章和音视频以及图书馆。
 - [中华网络圣约学院](<https://ccnci.org/>) · 中文  
   提供中文神学、圣经与敬拜培训讲课资源。
 - [健康教会九标志·核心课程](<https://cn.9marks.org/core-seminar>) · 中文、英文  
