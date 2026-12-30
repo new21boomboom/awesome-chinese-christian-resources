@@ -44,6 +44,8 @@
   配合 AI 插画阅读圣经，探索圣经人物、地点和家谱。
 - [智慧圣经 · 生命建造](<https://life-builds.com/>) · 中文  
   在线阅读中文圣经，查阅注解、串珠和百科，按计划读经打卡。
+- [Wordproject 多语言有声圣经](<https://www.wordproject.org/index_chinese.htm>) · 中文、英文、多语言  
+  边读和合本边听普通话朗读，也可以对照拼音、英文和其他语言。
 - [Logos 圣经软件](<https://sc.logos.com/>) · 中文、英文、多语言 · 部分免费  
   Logos 提供中文研经资源、圣经原文工具和注释，可在网页、电脑与手机上使用。
 - [橄榄树圣经](<https://www.olivetree.com/>) · 英文、多语言 · 部分免费  
@@ -52,6 +54,8 @@
   YouVersion 提供的儿童互动圣经故事应用。
 - [Bible.is 有声圣经](<https://www.bible.is/>) · 中文、英文、多语言 · 免费  
   Faith Comes By Hearing 提供的多语言圣经音频与视频。
+- [Bible Chat 圣经问答](<https://thebiblechat.com/>) · 中文、英文、多语言 · 部分免费  
+  AI 圣经问答、听经和每日灵修。
 - [赞美之泉](<https://sop.org/>) · 中文、英文 · 部分免费  
   华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。
 - [爱赞美](<https://www.zanmei.ai/>) · 中文  
