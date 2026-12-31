@@ -28,8 +28,6 @@
   在线阅读和收听多个圣经译本，支持译本对照与经文搜索。
 - [杭州教会 · 在线圣经](<https://hzjh.hangzhouchurch.com/bible/index.html>) · 中文  
   按旧约和新约书卷阅读中文圣经。
-- [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
-  免费在线读经，支持经文搜索和切换译本。
 - [Bible.org 圣经资源](<https://bible.org/>) · 中文、英文  
   圣经与研经资料网站，附中文圣经下载入口。
 - [圣经共享](<https://bibleeveryone.com/index.php>) · 中文  
@@ -40,20 +38,30 @@
   免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
 - [今日传真 · 圣经串珠](<https://www.qimiaoshengjing.com/chuanzhu.aspx>) · 中文、英文  
   按书卷和章节阅读经文，点选「串珠」查看相关经节，支持中文和英文 KJV。
-- [圣经中文标准译本](<https://chinesestandardbible.com/>) · 中文  
-  在线阅读中文标准译本，支持简繁切换、经文对照和听读。
-- [圣经研读课件下载](<https://biblestudydownloads.org/languages/chinese/>) · 中文、英文、多语言 · 免费  
-  按圣经书卷和主题下载中文查经讲义、PDF 和可编辑的 PowerPoint 课件。
+- [STEP 圣经原文研读](<https://www.stepbible.org/?lang=zh>) · 中文、英文、多语言  
+  用中文经文对照原文字词、语法和其他译本。
+- [圣经·百宝书](<https://baibaoshu.net/>) · 中文  
+  听读圣经，查找小组和儿童聚会材料。
+- [Best Commentaries 圣经注释书评](<https://bestcommentaries.com/zh/?culture=zh>) · 中文、英文 · 付费  
+  按圣经书卷比较注释书的评分、书评和推荐书单。
+- [圣经原文在线学习平台](<https://learner.bible/lang?lang=zh-Hans>) · 中文、英文、多语言  
+  用带语法标注的希伯来文和希腊文经文练习原文阅读。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
+- [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
+  免费在线读经，支持经文搜索和切换译本。
+- [圣经中文标准译本](<https://chinesestandardbible.com/>) · 中文  
+  在线阅读中文标准译本，支持简繁切换、经文对照和听读。
 - [Bible Hub 圣经查考](<https://biblehub.com/>) · 英文 · 免费  
   提供英文译本平行阅读、注释与希伯来文和希腊文工具。
 - [国际标准圣经百科全书 ISBE](<https://www.internationalstandardbible.com/>) · 英文 · 免费  
   可按字母索引或搜索查阅的免费英文圣经百科。
-- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
-  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
+- [TIPs · 圣经翻译比较工具](<https://tips.translation.bible/>) · 英文、多语言  
+  对照不同语言和文化中的圣经翻译表达。
+- [AndBible · 开源圣经研读软件](<https://andbible.org/>) · 英文 · 免费  
+  在手机和电脑上离线阅读圣经，并使用笔记和研读工具。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [圣经综合解读](<https://cmcbiblereading.com/>) · 中文 · 免费  
   按新旧约书卷编排的中文圣经解读。
 - [华人基督徒查经资料网站](<https://www.ccbiblestudy.org/index-S.htm>) · 中文、英文 · 免费  
@@ -82,6 +90,10 @@
   边读和合本边听普通话朗读，也可以对照拼音、英文和其他语言。
 - [圣经恢复本](<https://recoveryversion.com.tw/>) · 中文、英文  
   在线阅读和检索恢复本经文，支持简繁切换，适合与和合本、新译本对照研读。
+- [阎大卫有声圣经](<https://davidyenaudiobible.com/>) · 中文  
+  收听阎大卫朗读的中文和合本有声圣经。
+- [伴读圣经](<https://www.bdbible.com/index.html>) · 中文  
+  每日读经、灵修默想和背经练习。
 - [Bible.is 有声圣经](<https://www.bible.is/>) · 中文、英文、多语言 · 免费  
   Faith Comes By Hearing 提供的多语言圣经音频与视频。
 - [Bible Chat 圣经问答](<https://thebiblechat.com/>) · 中文、英文、多语言 · 部分免费  

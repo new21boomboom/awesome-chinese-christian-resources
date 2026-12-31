@@ -24,14 +24,26 @@
   为教会聚会与敬拜设计的桌面投影软件，可组织投影内容并播放音视频。
 - [爱祷告 iPray](<https://ipray.love/?language=zh>) · 中文、英文 · 免费  
   免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
+- [友声同行](<https://ystx.org/>) · 中文 · 免费  
+  好牧人事工的华语音频应用，收听圣经讲解、家庭节目和诗歌。
 - [诗歌本](<https://appsky.icu/#/hymn>) · 中文 · 免费  
   以歌谱为主的中文圣诗工具，收录多地诗歌本，提供手机和电脑版本。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
+- [福音诗歌](<https://web.fuyinshige.com/>) · 中文 · 免费  
+  在线听经典与现代赞美诗，按歌名、歌手或歌单搜索。
+- [微读书城](<https://wdbook.com/app>) · 中文  
+  面向中文读者的基督教电子书平台，可在官方页面选择下载方式。
+- [福音TV](<https://www.fytvapp.com/tv.html>) · 中文  
+  中文福音视频平台，提供移动端、电脑和电视端客户端。
+- [福音FM](<https://www.fytvapp.com/fm.html>) · 中文 · 免费  
+  收听中文圣经朗读、信仰课程和有声书。
 - [Accordance 圣经软件](<https://www.accordancebible.com/>) · 英文 · 付费  
   面向深入研经和原文研究的桌面及移动软件。
 - [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
   经典的Windows圣经阅读、检索与注释工具。
+- [AndBible · 开源圣经研读软件](<https://andbible.org/>) · 英文 · 免费  
+  在手机和电脑上离线阅读圣经，并使用笔记和研读工具。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
   英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
@@ -46,6 +58,8 @@
   在线阅读中文圣经，查阅注解、串珠和百科，按计划读经打卡。
 - [Wordproject 多语言有声圣经](<https://www.wordproject.org/index_chinese.htm>) · 中文、英文、多语言  
   边读和合本边听普通话朗读，也可以对照拼音、英文和其他语言。
+- [伴读圣经](<https://www.bdbible.com/index.html>) · 中文  
+  每日读经、灵修默想和背经练习。
 - [Logos 圣经软件](<https://sc.logos.com/>) · 中文、英文、多语言 · 部分免费  
   Logos 提供中文研经资源、圣经原文工具和注释，可在网页、电脑与手机上使用。
 - [橄榄树圣经](<https://www.olivetree.com/>) · 英文、多语言 · 部分免费  
@@ -60,11 +74,11 @@
   华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。
 - [爱赞美](<https://www.zanmei.ai/>) · 中文  
   可按歌手、专辑和歌单查找华语基督教诗歌。
-- [微读书城](<https://wdbook.com/app>) · 中文  
-  面向中文读者的基督教电子书平台，可在官方页面选择下载方式。
-- [福音TV](<https://www.fytvapp.com/tv.html>) · 中文  
-  中文福音视频平台，提供移动端、电脑和电视端客户端。
 - [BBN 圣经广播网](<https://bbn1.bbnradio.org/schinese/>) · 中文、英文、多语言 · 免费  
   免费收听中文基督教广播，提供圣经教导、灵修、诗歌和节目重播。
 - [宣教日引](<https://www.cross-roads.org/>) · 中文、英文 · 免费  
   万民福音使团出版的宣教代祷与灵修季刊，提供每日阅读、音频与手机应用。
+- [生命广播网](<https://cgbc.net/>) · 中文、英文、多语言  
+  收听华语、粤语和英语广播，并查找灵修与查经节目。
+- [更新传道会](<https://crmnj.org/zh_cn/>) · 中文  
+  查找中文圣经讲座、更新学院课程和《更新月刊》。

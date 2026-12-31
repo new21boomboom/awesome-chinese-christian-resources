@@ -6,6 +6,8 @@
 
 - [赞！赞美诗歌](<https://www.zanmeishige.net/>) · 中文 · 免费  
   福音音乐 App，可在线收听原创诗歌，并下载手机或电脑客户端。
+- [天韵合唱团](<https://www.heavenlymelody.com.tw/>) · 中文  
+  华语福音合唱团的官方作品与专辑目录。
 - [声合为一](<https://www.laijingbai.com/>) · 中文  
   提供华语诗歌推荐、敬拜文章及部分双语资源。
 - [轻轻听](<https://glm.yulecedar.com/>) · 中文 · 免费  
@@ -24,12 +26,18 @@
   浏览盛晓玫与泥土音乐发布的华语敬拜诗歌、专辑和事工资讯。
 - [香港基督徒音乐事工协会 ACM](<https://www.hkacm.org/>) · 中文 · 部分免费  
   查找 ACM 敬拜诗歌，了解诗班培训和诗歌使用授权。
-- [救世传播协会（ORTV）](<https://www.ortv.com/>) · 中文、英文  
-  台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
-- [天韵合唱团](<https://www.heavenlymelody.com.tw/>) · 中文  
-  华语福音合唱团的官方作品与专辑目录。
 - [小草诗歌](<https://www.xiaocaoshige.org/>) · 中文、英文 · 免费  
   按专辑查找小草的原创福音诗歌、视频和创作见证。
+- [Small Church Music · 中文诗歌伴奏](<https://smallchurchmusic.com/Display_HymnBooks-New.php?TY=18-TheNewHymnal-Chinese>) · 中文、英文  
+  按中文诗歌集查找曲调、伴奏和可用乐谱。
+- [中英文赞美诗排行榜](<https://chinasundayschool.wpcomstaging.com/>) · 中文、英文  
+  按语言和主题找诗歌，浏览中英文赞美诗榜单和主日学儿歌。
+- [生命诗歌](<https://shengmingshige.net/listing>) · 中文  
+  按编号、歌名或主题查找中文诗歌，查看歌词和音乐下载入口。
+- [救世传播协会（ORTV）](<https://www.ortv.com/>) · 中文、英文  
+  台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
+- [福音诗歌](<https://web.fuyinshige.com/>) · 中文 · 免费  
+  在线听经典与现代赞美诗，按歌名、歌手或歌单搜索。
 - [Hymnary 诗歌档案](<https://hymnary.org/>) · 英文 · 部分免费  
   可按歌词、曲调、作者和诗歌集查找圣诗。
 - [Getty Music 圣诗](<https://www.gettymusic.com/>) · 英文 · 部分免费  
