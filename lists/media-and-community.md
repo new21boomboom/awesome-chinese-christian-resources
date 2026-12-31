@@ -6,6 +6,8 @@
 
 - [爱祷告 iPray](<https://ipray.love/?language=zh>) · 中文、英文 · 免费  
   免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
+- [港九培灵研经会](<https://www.hkbibleconference.org/>) · 中文  
+  按年份查找研经会、讲道会和奋兴会讲章，跟着「每月研习」读经。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
 - [AiNews 爱报道](<https://www.loveainews.com/home>) · 中文、英文  
@@ -14,8 +16,8 @@
   华语基督教媒体，提供信仰见证、人物访谈、时评、音频与原创内容。
 - [救世传播协会（ORTV）](<https://www.ortv.com/>) · 中文、英文  
   台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
-- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
-  台湾华语基督教新闻网站，报道教会活动与信仰见证。
+- [爱诺园](<https://loveuno.com/>) · 中文  
+  中华基督教网络发展协会提供的基督徒交友平台。
 - [真理报](<https://truthmonthly.com/>) · 中文  
   在加拿大创办的华语福音报刊，提供信仰与生活文章。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
@@ -44,8 +46,8 @@
   阅读教会历史、基督教思想和中国近现代史专题，下载各期杂志 PDF。
 - [福音TV](<https://www.fytvapp.com/tv.html>) · 中文  
   中文福音视频平台，提供移动端、电脑和电视端客户端。
-- [爱诺园](<https://loveuno.com/>) · 中文  
-  中华基督教网络发展协会提供的基督徒交友平台。
+- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
+  台湾华语基督教新闻网站，报道教会活动与信仰见证。
 - [EveryStudent 台湾大学生信仰问答](<https://everystudent.com.tw/>) · 中文 · 免费  
   从孤单、苦难和人际关系谈起，回应大学生对上帝和耶稣的疑问。
 - [CGN 中文台](<https://chinese.cgntv.net/>) · 中文  
@@ -56,6 +58,8 @@
   提摩太·凯勒及相关事工的讲道、播客与文章。
 - [Evangelical Focus](<https://evangelicalfocus.com/>) · 英文  
   面向欧洲的英文基督教新闻与评论，关注教会和社会议题。
+- [K-LOVE 基督教音乐电台](<https://www.klove.com/>) · 英文  
+  收听英语基督教音乐，查找歌手和歌曲，阅读每日经文。
 - [阎大卫有声圣经](<https://davidyenaudiobible.com/>) · 中文  
   收听阎大卫朗读的中文和合本有声圣经。
 - [华人基督徒培训供应中心（华训）](<https://www.cctrcus.org/sound/s-ma.html>) · 中文  
@@ -114,5 +118,7 @@
   收听华语、粤语和英语广播，并查找灵修与查经节目。
 - [有盏灯](<https://ocfuyin.org/>) · 中文  
   阅读面向华人读者的信仰文章、见证和专题内容。
+- [直到地极](<https://jianzhengjc.com/>) · 中文  
+  听主日讲道，读信仰见证，跟着「早安神学」学习祷告和教会生活。
 - [海外校园机构](<https://blog.oc.org/>) · 中文  
   面向华人学生和学者的福音读物、信仰见证与培训材料。

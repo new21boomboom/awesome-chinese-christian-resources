@@ -28,6 +28,8 @@
   好牧人事工的华语音频应用，收听圣经讲解、家庭节目和诗歌。
 - [诗歌本](<https://appsky.icu/#/hymn>) · 中文 · 免费  
   以歌谱为主的中文圣诗工具，收录多地诗歌本，提供手机和电脑版本。
+- [爱赞美](<https://www.zanmei.ai/>) · 中文  
+  可按歌手、专辑和歌单查找华语基督教诗歌。
 - [福音诗歌](<https://web.fuyinshige.com/>) · 中文 · 免费  
   在线听经典与现代赞美诗，按歌名、歌手或歌单搜索。
 - [微读书城](<https://wdbook.com/app>) · 中文  
@@ -36,14 +38,16 @@
   中文福音视频平台，提供移动端、电脑和电视端客户端。
 - [福音FM](<https://www.fytvapp.com/fm.html>) · 中文 · 免费  
   收听中文圣经朗读、信仰课程和有声书。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [Accordance 圣经软件](<https://www.accordancebible.com/>) · 英文 · 付费  
   面向深入研经和原文研究的桌面及移动软件。
 - [e-Sword 圣经软件](<https://www.e-sword.net/>) · 英文 · 部分免费  
   经典的Windows圣经阅读、检索与注释工具。
 - [AndBible · 开源圣经研读软件](<https://andbible.org/>) · 英文 · 免费  
   在手机和电脑上离线阅读圣经，并使用笔记和研读工具。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
+- [K-LOVE 基督教音乐电台](<https://www.klove.com/>) · 英文  
+  收听英语基督教音乐，查找歌手和歌曲，阅读每日经文。
 - [FaithTools 基督教应用目录](<https://faith.tools/>) · 英文  
   英文基督教应用目录，可查找圣经、祷告、灵修与教会事工工具。
 - [唯独圣经](<https://wdsj.wxsorg.com/>) · 中文  
@@ -72,8 +76,6 @@
   AI 圣经问答、听经和每日灵修。
 - [赞美之泉](<https://sop.org/>) · 中文、英文 · 部分免费  
   华语敬拜音乐事工，提供诗歌目录、专辑与敬拜活动资讯。
-- [爱赞美](<https://www.zanmei.ai/>) · 中文  
-  可按歌手、专辑和歌单查找华语基督教诗歌。
 - [BBN 圣经广播网](<https://bbn1.bbnradio.org/schinese/>) · 中文、英文、多语言 · 免费  
   免费收听中文基督教广播，提供圣经教导、灵修、诗歌和节目重播。
 - [宣教日引](<https://www.cross-roads.org/>) · 中文、英文 · 免费  

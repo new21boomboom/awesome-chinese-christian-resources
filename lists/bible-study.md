@@ -34,24 +34,28 @@
   用时间轴、地图和图表查看圣经人物与事件的背景。
 - [Ezra 经文查询工具](<https://kenhung.github.io/Ezra/>) · 中文 · 免费  
   按词义查找相关经文，也能为网页上的经文引用显示预览。
-- [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
-  免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
 - [今日传真 · 圣经串珠](<https://www.qimiaoshengjing.com/chuanzhu.aspx>) · 中文、英文  
   按书卷和章节阅读经文，点选「串珠」查看相关经节，支持中文和英文 KJV。
-- [STEP 圣经原文研读](<https://www.stepbible.org/?lang=zh>) · 中文、英文、多语言  
-  用中文经文对照原文字词、语法和其他译本。
+- [圣经中文标准译本](<https://chinesestandardbible.com/>) · 中文  
+  在线阅读中文标准译本，支持简繁切换、经文对照和听读。
 - [圣经·百宝书](<https://baibaoshu.net/>) · 中文  
   听读圣经，查找小组和儿童聚会材料。
 - [Best Commentaries 圣经注释书评](<https://bestcommentaries.com/zh/?culture=zh>) · 中文、英文 · 付费  
   按圣经书卷比较注释书的评分、书评和推荐书单。
+- [Faith.network 查经](<https://faith.network/zh/>) · 中文、英文、多语言 · 免费  
+  选一节经文，按阅读时间和程度查看经文背景、解释与应用。
 - [圣经原文在线学习平台](<https://learner.bible/lang?lang=zh-Hans>) · 中文、英文、多语言  
   用带语法标注的希伯来文和希腊文经文练习原文阅读。
 - [H.Land](<https://h-land.live/>) · 中文  
   华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
 - [BibleNow 中文圣经](<https://biblenow.net/zh>) · 中文  
   免费在线读经，支持经文搜索和切换译本。
-- [圣经中文标准译本](<https://chinesestandardbible.com/>) · 中文  
-  在线阅读中文标准译本，支持简繁切换、经文对照和听读。
+- [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
+  免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
+- [STEP 圣经原文研读](<https://www.stepbible.org/?lang=zh>) · 中文、英文、多语言  
+  用中文经文对照原文字词、语法和其他译本。
+- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
+  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [Bible Hub 圣经查考](<https://biblehub.com/>) · 英文 · 免费  
   提供英文译本平行阅读、注释与希伯来文和希腊文工具。
 - [国际标准圣经百科全书 ISBE](<https://www.internationalstandardbible.com/>) · 英文 · 免费  
@@ -60,8 +64,6 @@
   对照不同语言和文化中的圣经翻译表达。
 - [AndBible · 开源圣经研读软件](<https://andbible.org/>) · 英文 · 免费  
   在手机和电脑上离线阅读圣经，并使用笔记和研读工具。
-- [蓝字圣经](<https://www.blueletterbible.org/>) · 英文 · 免费  
-  结合英文圣经、原文编号、词典、注释与讲解资料。
 - [圣经综合解读](<https://cmcbiblereading.com/>) · 中文 · 免费  
   按新旧约书卷编排的中文圣经解读。
 - [华人基督徒查经资料网站](<https://www.ccbiblestudy.org/index-S.htm>) · 中文、英文 · 免费  

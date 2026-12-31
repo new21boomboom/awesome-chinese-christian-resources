@@ -8,10 +8,6 @@
   用动画、播客和课程介绍圣经各卷及核心主题。
 - [历史信仰](<https://thehistoricfaith.com/zh>) · 中文、英文 · 免费  
   免费早期教会课程、教父文库、有声圣经与查经工具。
-- [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
-  免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
-- [STEP 圣经原文研读](<https://www.stepbible.org/?lang=zh>) · 中文、英文、多语言  
-  用中文经文对照原文字词、语法和其他译本。
 - [圣经·百宝书](<https://baibaoshu.net/>) · 中文  
   听读圣经，查找小组和儿童聚会材料。
 - [第三千禧年神学教育](<https://thirdmill.org/>) · 中文、英文、多语言 · 免费  
@@ -30,8 +26,6 @@
   繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [生命之道](<https://logoszoes.org/>) · 中文  
   杨全荣牧师的华语释经讲道网站，按圣经经卷整理讲道、文字稿和读经计划。
-- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
-  提供救恩专题、图解和教义资料。
 - [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
   数码圣经协会编制的华语基督教电子资料汇编。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
@@ -66,10 +60,12 @@
   用带语法标注的希伯来文和希腊文经文练习原文阅读。
 - [西缅信托 · 释经讲道训练](<https://simeontrust.org/zh-hant/>) · 中文、英文  
   通过释经和讲道课程学习怎样忠实传讲圣经。
-- [香港浸会大学图书馆 · 基督教在华发展史文献](<https://library.hkbu.edu.hk/collections/special-collections-archives/ahc/>) · 中文、英文  
-  查找中国基督教史料、传教士书信、旧照片和剪报。
+- [港九培灵研经会](<https://www.hkbibleconference.org/>) · 中文  
+  按年份查找研经会、讲道会和奋兴会讲章，跟着「每月研习」读经。
 - [来装备](<https://laizhuangbei.com/>) · 中文  
   按主题查找中文神学课程、归正信仰书籍和有声书。
+- [合理的信仰](<https://cn.reasonablefaith.org/>) · 中文、英文  
+  威廉·莱恩·克雷格的护教文章与问答，讨论神的存在、苦难和耶稣复活。
 - [改革宗初学者](<https://www.reformedbeginner.net/>) · 中文  
   从信经、要理问答和专题文章入门，了解改革宗信仰。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
@@ -80,22 +76,28 @@
   查找香港读经会的读经计划、课程和家庭资源。
 - [台湾万国儿童布道团](<https://ceftw.org.tw/>) · 中文、英文  
   查找儿童主日学师资课程、儿童营会和节期教学材料。
+- [晓士顿中国教会](<https://ch.hcchome.org/>) · 中文、英文、多语言 · 免费  
+  按圣经书卷、专题或讲员查找华语和粤语主日讲道。
+- [研读圣经团契（BSF）](<https://www.bsfinternational.org/zh-hans/>) · 中文、英文 · 免费  
+  免费的跨宗派研经课程，提供逐节查经、小组讨论与自学资源。
+- [STEP 圣经原文研读](<https://www.stepbible.org/?lang=zh>) · 中文、英文、多语言  
+  用中文经文对照原文字词、语法和其他译本。
 - [以斯拉释经讲道网](<https://www.yisila.net/>) · 中文  
   按圣经卷册和主题整理释经讲道、查经与讲道训练资料。
 - [微读书城](<https://wdbook.com/app>) · 中文  
   面向中文读者的基督教电子书平台，可在官方页面选择下载方式。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
-- [合理的信仰](<https://cn.reasonablefaith.org/>) · 中文、英文  
-  威廉·莱恩·克雷格的护教文章与问答，讨论神的存在、苦难和耶稣复活。
+- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
+  提供救恩专题、图解和教义资料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
+- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
+  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [Ministry of Heaven](<https://ministryofheaven.org/>) · 英文 · 免费  
   免费英文圣经教学网站，按主题整理讲道、教学视频和文章。
 - [钟马田讲道资源库](<https://www.mljtrust.org/>) · 英文 · 免费  
   按圣经书卷、经文或主题查找钟马田的英文讲道录音。
-- [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
-  社区协作编辑的英文基督教百科，收录圣经、基督教教义和教会历史等条目。
 - [火花 SPARKS](<https://www.sparks.bible/#/index>) · 中文  
   中文圣经数字平台，提供多译本对照、原文查阅与研经资料。
 - [林格尼尔福音事工](<https://zh.ligonier.org/>) · 中文、英文、多语言 · 部分免费  
