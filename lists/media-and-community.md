@@ -8,8 +8,8 @@
   免费祷告与灵修平台，可匿名分享需要，也能为他人代祷。
 - [港九培灵研经会](<https://www.hkbibleconference.org/>) · 中文  
   按年份查找研经会、讲道会和奋兴会讲章，跟着「每月研习」读经。
-- [H.Land](<https://h-land.live/>) · 中文  
-  华语基督徒社区，提供电子圣经、祷告、灵修与听道笔记，以及论坛交流。
+- [H.Land](<https://h-land.live/>) · 中文 · 免费  
+  华语基督徒社区，可在网页或 App 上读经、记听道笔记、分享灵修心得。
 - [AiNews 爱报道](<https://www.loveainews.com/home>) · 中文、英文  
   面向亚裔美国读者的基督教媒体，发布时事评论、访谈与视频节目。
 - [境界](<https://jingjie.online/>) · 中文  
@@ -18,18 +18,16 @@
   台湾基督教非营利媒体机构，提供广播、影音、诗歌与信仰节目。
 - [爱诺园](<https://loveuno.com/>) · 中文  
   中华基督教网络发展协会提供的基督徒交友平台。
+- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
+  台湾华语基督教新闻网站，报道教会活动与信仰见证。
 - [真理报](<https://truthmonthly.com/>) · 中文  
   在加拿大创办的华语福音报刊，提供信仰与生活文章。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
-- [宇宙光杂志](<https://www.cosmiccare.org/magazine/>) · 中文  
-  台湾华语杂志，提供信仰、文化、人物与家庭专题，可查阅本期及过刊。
 - [唐崇荣国际布道团 · STEMI TV](<https://stemi.tv/>) · 中文、英文、多语言  
   观看唐崇荣牧师的讲经、布道会、专题讲座和要理问答录像。
 - [国际读经会台湾总会](<https://www.su101.net/>) · 中文  
   台湾读经事工，提供中文研经季刊、家庭灵修与儿童读经节目。
-- [道声](<https://www.daovoices.com/>) · 中文  
-  收录华语讲道录音、查经和研经文字资料。
 - [华人基督徒圣地和平网络](<https://ccphl.net/>) · 中文 · 免费  
   从基督信仰角度报道和讨论圣地议题的繁体中文网站。
 - [雅博网](<http://www.godyabo.cn/>) · 中文  
@@ -46,8 +44,12 @@
   阅读教会历史、基督教思想和中国近现代史专题，下载各期杂志 PDF。
 - [福音TV](<https://www.fytvapp.com/tv.html>) · 中文  
   中文福音视频平台，提供移动端、电脑和电视端客户端。
-- [基督教今日报](<https://www.cdn-news.org/>) · 中文  
-  台湾华语基督教新闻网站，报道教会活动与信仰见证。
+- [金灯台活页刊](<https://chs.goldenlampstand.org/index.php>) · 中文  
+  金灯台出版社的中文基督教刊物，刊载释经、灵修及教会事工文章。
+- [改革宗经典出版社](<https://china-truth.com/>) · 中文  
+  华语改革宗神学出版社，提供出版书目与相关资源。
+- [宇宙光杂志](<https://www.cosmiccare.org/magazine/>) · 中文  
+  台湾华语杂志，提供信仰、文化、人物与家庭专题，可查阅本期及过刊。
 - [EveryStudent 台湾大学生信仰问答](<https://everystudent.com.tw/>) · 中文 · 免费  
   从孤单、苦难和人际关系谈起，回应大学生对上帝和耶稣的疑问。
 - [CGN 中文台](<https://chinese.cgntv.net/>) · 中文  
@@ -102,10 +104,6 @@
   面向中文读者的基督教资讯与报道平台。
 - [时代论坛](<https://christiantimes.org.hk/Common/Reader/Version/Show.jsp?Pid=101&Version=0&Charset=gb2312>) · 中文  
   香港基督教媒体，提供教会新闻、社会评论和专栏。
-- [金灯台活页刊](<https://chs.goldenlampstand.org/index.php>) · 中文  
-  金灯台出版社的中文基督教刊物，刊载释经、灵修及教会事工文章。
-- [改革宗经典出版社](<https://china-truth.com/>) · 中文  
-  华语改革宗神学出版社，提供出版书目与相关资源。
 - [恩雨之声](<https://sobem.org/>) · 中文  
   加拿大华语福音媒体事工，发布生命见证、人物访谈及国语、粤语节目。
 - [宣教日引](<https://www.cross-roads.org/>) · 中文、英文 · 免费  

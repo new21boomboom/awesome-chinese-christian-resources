@@ -26,6 +26,8 @@
   繁体中文圣经学习网站，提供图解圣经、圣经地图、历史背景和灵修材料。
 - [生命之道](<https://logoszoes.org/>) · 中文  
   杨全荣牧师的华语释经讲道网站，按圣经经卷整理讲道、文字稿和读经计划。
+- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
+  提供救恩专题、图解和教义资料。
 - [信仰宝库](<https://media.sabda.org/kios/DVD_Mandarin/CD--Chinese_Treasures_5.0/dbs/gb/libraries.htm>) · 中文  
   数码圣经协会编制的华语基督教电子资料汇编。
 - [基督教海报](<https://ccposters.com/zh/pg/home/>) · 中文、英文  
@@ -36,6 +38,8 @@
   香港福音机构，提供中文门训、小组查经和灵修资源。
 - [海天书楼](<https://www.rockhousepublishers.com/>) · 中文  
   香港华人基督教出版社，出版《圣经启导本》及中文研经、灵修和儿童读物。
+- [道声](<https://www.daovoices.com/>) · 中文  
+  收录华语讲道录音、查经和研经文字资料。
 - [儿童天地](<https://www.lovekid.hk/>) · 中文  
   香港万国儿童布道团的儿童资源网站，提供圣经故事、动画和诗歌。
 - [圣经研读课件下载](<https://biblestudydownloads.org/languages/chinese/>) · 中文、英文、多语言 · 免费  
@@ -70,8 +74,6 @@
   从信经、要理问答和专题文章入门，了解改革宗信仰。
 - [开路者国际传播协会](<https://www.kairos-usa.org/zh-CN>) · 中文、英文  
   面向华人的基督教媒体与门徒培训平台，提供灵修、查经和影音课程。
-- [道声](<https://www.daovoices.com/>) · 中文  
-  收录华语讲道录音、查经和研经文字资料。
 - [香港读经会](<https://hksu.org.hk/home/>) · 中文  
   查找香港读经会的读经计划、课程和家庭资源。
 - [台湾万国儿童布道团](<https://ceftw.org.tw/>) · 中文、英文  
@@ -88,8 +90,6 @@
   面向中文读者的基督教电子书平台，可在官方页面选择下载方式。
 - [贝特·哈米德拉什](<https://bethamidrash.org/?lang=zh>) · 中文、英文、多语言 · 免费  
   犹太教文献参考，提供中文界面，可查阅塔纳赫（旧约）、妥拉及犹太传统注释。
-- [华恩圣经研究网](<https://fenzhi.org/>) · 中文  
-  提供救恩专题、图解和教义资料。
 - [圣经培训](<https://www.biblicaltraining.org/>) · 英文 · 部分免费  
   由教师和牧者讲授的免费及进阶圣经课程平台。
 - [WikiChristian 基督教百科](<https://www.wikichristian.org/>) · 英文 · 免费  
